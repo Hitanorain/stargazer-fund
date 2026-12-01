@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-30",
+  "kind": "daily",
+  "written_at": "21:50 ET",
+  "headline": "11月收官纳指再涨，QQQ回补成交，防守股拖累当日",
+  "mood": "中性",
+  "market": "11 月最后一个交易日美股继续反弹：Kiplinger 报道标普 500 +0.7%、纳指 +1.5%、道指 +0.1%。快照里 QQQ 收 658.15（+1.1%，一周 +8.2%），SPY 732.92（+0.6%），SMH +2.1%；领涨的是 Alphabet +7.3%、Palo Alto +10.1%、美光 +6.7%，而必需消费和医药走弱（XLP -1.6%、沃尔玛 -2.3%、强生 -1.7%）。VIX 再降 7.8% 到 21.96，10 年期收益率约 4.92% 基本持平。",
+  "news": [
+    {"title": "Stocks Close Out Volatile November With a Win: Stock Market Today", "source": "Kiplinger", "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today"},
+    {"title": "Palo Alto Networks climbs 11% as cybersecurity stocks rise", "source": "Seeking Alpha", "url": "https://seekingalpha.com/news/4677399-palo-alto-networks-climbs-11-as-cybersecurity-stocks-rise"},
+    {"title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders", "source": "CFO Dive", "url": "https://cfodive.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/875916"},
+    {"title": "Fed's December Rate Hike Is Priced In, but January Remains Uncertain", "source": "Investing.com", "url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时快照仍是 11-27，手动触发 market 工作流后拿到 21:41 ET 的 11-30 收盘快照。今天能找到的收盘报道主要是 Kiplinger 一家，指数涨幅与快照方向一致，以快照为准；“AI 接近破解常用加密算法”之类带动网络安全股的说法只是传闻，不采用。\n今天的账：11-27 的 QQQ 买单按今天收盘成交，75 股、均价 658.48（含 0.05% 滑点），约 4.99% 净值。净值 990,579，当日 -0.12%，而 QQQ +1.1%。原因很清楚：新买的 QQQ 是收盘才成交的，今天的涨幅一分没吃到；同时防守持仓整体走弱——AAPL -1.3%、MSFT -1.1%、BRK-B -1.1%、MA -0.5%、XLV -0.5%。累计我们 -0.94%，QQQ 全收益 -7.28%，SPY -3.97%，领先 QQQ 约 6.3 个百分点（上周五约 7.5）。最大回撤仍是 -4.65%。\n对今天的理解：资金在从防守板块往科技和高贝塔方向轮动，VIX 一周 -17.5%、回到 22 附近，风险偏好在修复。这正是我们结构性低配科技最吃亏的情形，领先优势还会继续被侵蚀，这一点要正面承认。但宏观背景没有改善：12 月 9 日加息几乎被完全定价，1 月第二次加息的概率也在六成左右，周五的 11 月非农会决定这个概率往哪边走。所以今天不需要也不应该加速补仓——按规则非决策日也不能买，第二批是否买入留给 12-4 的周决策。\n对照条件：\n1）止损 / 减仓：QQQ 658.15 > 615 且 VIX 21.96 < 30；SPY 732.92 > 655；JPM 322.31 > 295；AAPL 354.00 > 340（距阈值约 4.1%，是离触发最近的一条）；MSFT 487.20 > 460（RSI 只有 20，超卖但离阈值还有 5.9%）；LLY 1394.32 > 1320。全部未触发，今天不下单。\n2）12-4 第二批条件（QQQ>630 且 VIX<25 且就业数据未推升加息预期）：前两项目前都满足，关键看周五的非农。\n候选：如果周五要补宽基，QQQ 仍然优先；Alphabet 今天放量 +7.3%，但单日事件驱动的大涨不追，先观察能否站稳 MA50（目前在其下方 6.5%）。",
+  "watch": [
+    "止损 / 减仓条件不变：QQQ<615 且 VIX>30 → 卖出 75 股 QQQ；SPY<655 且 VIX>35 → 卖 64 股 SPY；JPM<295 → 全卖 147 股；AAPL<340 → 卖 56 股；MSFT<460 → 卖 47 股；LLY<1320 → 卖 19 股",
+    "12-4 周决策第二批条件：QQQ>630 且 VIX<25 且 11 月非农未推升 1 月加息预期 → 再买约 5% 净值宽基（QQQ 优先）",
+    "12-4 周五 11 月非农（共识约 9 万、失业率 4.1%）；12 月 8-9 日 FOMC 与点阵图；1 月第二次加息概率",
+    "板块轮动：防守股（XLP、XLV、BRK-B、MA）走弱是否持续；AAPL 距 340 阈值约 4%",
+    "芯片与英伟达：SMH 449、英伟达 152.55，S&P 评级观察与调查进展"
+  ]
+}
