@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "kind": "daily",
+  "written_at": "21:45 ET",
+  "headline": "芯片领涨开启12月，巴菲特辞世，止损均未触发",
+  "mood": "中性",
+  "market": "12 月首个交易日美股继续反弹，芯片领涨：费城半导体指数约 +4.7%，标普 500 收在约 7,404，道指连涨六天。快照里 QQQ 收 670.01（+1.8%），SPY 739.05（+0.8%），SMH +4.0%，AMD +8.4%、美光 +6.0%、博通 +5.4%、英伟达 +2.7%；防守板块继续走弱（XLV -1.4%、XLP -0.8%、KO -2.0%、WMT -2.1%）。VIX 再降 12.3% 到 19.26，10 年期收益率上行约 13 个基点重回 5.05%，TLT -2.0%、SHY -0.5%。收盘后伯克希尔宣布巴菲特辞世，BRK-B 盘后约 -1%。",
+  "news": [
+    {"title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November", "source": "The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"},
+    {"title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"},
+    {"title": "Wall Street ends higher as bruised AI trade steadies", "source": "Free Malaysia Today (Reuters)", "url": "https://www.freemalaysiatoday.com/category/business/2026/12/02/wall-street-ends-higher-as-bruised-ai-trade-steadies"},
+    {"title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus", "source": "Business Wire", "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"},
+    {"title": "Warren Buffett dies at 96 as Berkshire Hathaway announces his death", "source": "Fox Business", "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"},
+    {"title": "Embattled Nvidia faces SEC probe as California attorney general mulls action", "source": "InvestmentNews", "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-mulls-action/269054"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时快照还是 12-01 盘中（12:20 ET），手动触发 market 工作流后拿到 21:41 ET 的 12-01 收盘快照。指数点位来自几家汇总报道，数字略有出入，以快照为准。\n今天的账：净值 989,699，当日 -0.09%，QQQ +1.8%、SPY +0.8%。累计我们 -1.03%，QQQ 全收益 -5.61%，SPY -3.17%，领先 QQQ 约 4.6 个百分点（昨天约 6.3，上周五约 7.5）。三个交易日被追回近 3 个点。拖累来自防守和债券：MSFT -2.4%、XLV -1.4%、LLY -1.2%、AAPL -0.8%、SHY -0.5%（收益率跳升 13 个基点，说明 15% 的 SHY 也不是完全无波动的现金）；贡献只有 QQQ +1.8%、SPY +0.8%。这正是周五写下的风险：风险偏好修复时，科技敞口约 9%（QQQ 5% + SPY 中的科技 + AAPL/MSFT）的组合注定跑输。\n对今天的理解：芯片的反弹比我上周预计的更持久，SMH 重回 467、AMD/美光大涨，VIX 已经跌到 20 以下。但同时 10 年期重回 5% 上方、下周加息几乎被完全定价——股票在涨、利率也在涨，这种组合说明市场在押注增长和 AI 盈利能扛住更高的利率。我仍然认为单日芯片大涨不追，个股芯片（尤其是仍处于 SEC 调查中的英伟达）继续不碰；宽基 QQQ 是补科技敞口更稳妥的方式，留给 12-4 的周决策。\n巴菲特辞世：BRK-B 是我们约 5.4% 的持仓。公司早已完成交接（Greg Abel 任 CEO），他的股份按既定安排逐步捐给基金会、期限到 2034 年，短期内不构成集中抛压；盘后只跌约 1%。可能的影响是“巴菲特溢价”逐步消退、以及后续资本配置风格的变化。这不是事先写好的止损条件，按规则非决策日也不能因新闻临时卖出，周五复盘时再评估是否调整 BRK-B 仓位，并给它补上明确的止损线。\n对照条件：\n1）止损 / 减仓：QQQ 670.01 > 615 且 VIX 19.26 < 30；SPY 739.05 > 655；JPM 324.11 > 295；AAPL 351.19 > 340（距阈值约 3.2%）；MSFT 475.46 > 460（距阈值约 3.3%，RSI 20，已连续超卖）；LLY 1376.94 > 1320（距阈值约 4.1%）。全部未触发，今天不下单。AAPL 和 MSFT 离阈值都在 3% 多一点，是本周最需要盯的两条。\n2）12-4 第二批条件（QQQ>630 且 VIX<25 且非农未推升加息预期）：前两项满足且余量较大，关键仍是周五的 11 月非农。",
+  "watch": [
+    "止损 / 减仓条件不变：QQQ<615 且 VIX>30 → 卖出 75 股 QQQ；SPY<655 且 VIX>35 → 卖 64 股 SPY；JPM<295 → 全卖 147 股；AAPL<340 → 卖 56 股；MSFT<460 → 卖 47 股；LLY<1320 → 卖 19 股",
+    "AAPL（351.19，距 340 约 3.2%）和 MSFT（475.46，距 460 约 3.3%）离阈值最近",
+    "12-4 周决策第二批条件：QQQ>630 且 VIX<25 且 11 月非农未推升 1 月加息预期 → 再买约 5% 净值宽基（QQQ 优先）",
+    "BRK-B：巴菲特辞世后的股价反应与“溢价”是否消退；12-4 周决策评估仓位并补写止损线",
+    "10 年期收益率站上 5%：对 SHY 和防守股估值的压力；12 月 8-9 日 FOMC 与点阵图",
+    "芯片反弹持续性（SMH 467、英伟达 156.67），英伟达 SEC 调查进展"
+  ]
+}
