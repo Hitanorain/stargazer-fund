@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "kind": "daily",
+  "written_at": "21:45 ET",
+  "headline": "芯片回落纳指止步三连涨，防守股反弹，止损均未触发",
+  "mood": "中性",
+  "market": "美股分化：道指 +0.6% 收 51,257，连涨七天；标普 500 基本持平（-0.04%）；纳指 -0.45%，结束三连涨。费城半导体指数 -2.6%，英伟达在周四黄仁勋出席参议院银行委员会作证前下跌。快照里 QQQ 收 666.26（-0.6%），SPY 738.86（持平），SMH -2.5%，英伟达 -3.2%、AMAT -4.1%、LRCX -3.9%、TXN -3.4%；昨天走弱的防守板块回升（XLV +1.7%、XLP +1.3%、XLU +1.4%、LLY +2.4%、UNH +2.5%）。VIX 再降 4.6% 到 18.38，10 年期收益率约 5.08%。",
+  "news": [
+    {"title": "Wall Street Ends Mixed; Nvidia Weighs on Nasdaq", "source": "GV Wire (Reuters)", "url": "https://gvwire.com/2026/12/02/wall-street-ends-mixed-nvidia-weighs-on-nasdaq/"},
+    {"title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"},
+    {"title": "Stock Market Today, December 2, 2026: Chip Stocks Fall", "source": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时快照已是 12-02 收盘（17:40 ET 生成），无需手动触发。指数点位来自 Reuters 转载和 Yahoo 的收盘报道，英伟达跌幅各家写 2.2%~3.2% 不等，以快照（-3.2%）为准。今天没有找到 ADP 等就业数据的可靠一手报道，不引用具体数字。\n今天的账：净值 992,745，当日 +0.31%，QQQ -0.6%、SPY 持平。累计我们 -0.73%，QQQ 全收益 -6.13%，SPY -3.20%，领先 QQQ 约 5.4 个百分点（昨天约 4.6）。贡献来自防守仓：LLY +2.4%、XLV +1.7%、MA +1.6%、BRK-B +0.4%、JPM +0.3%；拖累是 QQQ -0.6% 和 AAPL -0.1%。这和过去三天正好反过来——当芯片带头回撤时，我们的低贝塔组合就显出价值。但一天的轮动说明不了什么，结构性低配科技的问题没有因为今天而改变。\n对今天的理解：芯片在昨天“12 月最强开局”之后立刻回吐，SMH 从 467 回到 455，说明这轮反弹仍以短线资金为主、分歧很大；英伟达面临 SEC 调查，明天黄仁勋在参议院作证是一个新的事件风险。另一面，VIX 已降到 18 附近、道指七连涨，市场整体并不恐慌。10 年期 5.08% 是最需要盯的宏观变量：它既压制成长股估值，也让 15% 的 SHY 持续小幅亏损。我仍维持上周的结论——个股芯片不碰，补科技敞口用宽基 QQQ，第二批是否买入留到 12-4 的周决策，并看周五非农。\nBRK-B：今天 +0.4% 收 575.96，市场对巴菲特相关消息的反应平静（今天未能检索到更多权威报道，不作进一步解读）；按计划在周五周决策时为它补写止损线。\n对照条件：\n1）止损 / 减仓：QQQ 666.26 > 615 且 VIX 18.38 < 30；SPY 738.86 > 655；JPM 325.10 > 295；AAPL 350.95 > 340（距阈值约 3.1%）；MSFT 476.54 > 460（距阈值约 3.5%，RSI 24 仍处超卖）；LLY 1410.55 > 1320（距阈值约 6.4%）。全部未触发，今天不下单。\n2）12-4 第二批条件（QQQ>630 且 VIX<25 且非农未推升加息预期）：前两项满足且余量较大，关键仍是周五的 11 月非农。",
+  "watch": [
+    "止损 / 减仓条件不变：QQQ<615 且 VIX>30 → 卖出 75 股 QQQ；SPY<655 且 VIX>35 → 卖 64 股 SPY；JPM<295 → 全卖 147 股；AAPL<340 → 卖 56 股；MSFT<460 → 卖 47 股；LLY<1320 → 卖 19 股",
+    "AAPL（350.95，距 340 约 3.1%）和 MSFT（476.54，距 460 约 3.5%）离阈值最近",
+    "12-3 黄仁勋参议院银行委员会作证；英伟达 SEC 调查进展；SMH 455 能否守住",
+    "12-4 周决策第二批条件：QQQ>630 且 VIX<25 且 11 月非农未推升 1 月加息预期 → 再买约 5% 净值宽基（QQQ 优先）；为 BRK-B 补写止损线",
+    "10 年期收益率 5.08%：对 SHY 与成长股估值的压力；12 月 8-9 日 FOMC 与点阵图"
+  ]
+}
