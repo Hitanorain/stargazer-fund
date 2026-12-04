@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "kind": "daily",
+  "written_at": "21:40 ET",
+  "headline": "黄仁勋作证日芯片大涨，组合小跌，MSFT距止损线仅1.5%",
+  "mood": "中性",
+  "market": "美股收盘涨跌互现：多家报道纳指约 +0.3%、标普 500 小幅收高、道指结束连涨下跌。费城半导体指数大涨约 3.9%，但英伟达在黄仁勋出席参议院银行委员会作证（超过三小时）当天收跌 0.8% 至 150.57；比特币大跌，Salesforce 走弱。快照里 QQQ 收 672.16（+0.9%），SPY 739.18（持平），SMH +3.0%，AMD +7.1%、美光 +5.8%；网络安全和 IBM、思科领涨（PANW +14.2%、IBM +8.7%、CSCO +7.5%），COIN -9.9%、CRM -4.9%。VIX 18.46 基本不变，10 年期收益率约 5.08%。",
+  "news": [
+    {"title": "Dow Snaps Win Streak as Salesforce, Nvidia Drop: Stock Market Today", "source": "Kiplinger", "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"},
+    {"title": "Wall Street mixed amid crypto rout, Nasdaq turns higher as Huang grilled by Senate", "source": "Investing.com", "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"},
+    {"title": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.", "source": "IBTimes", "url": "https://www.ibtimes.com/stocks-mixed-nvidia-testimony-tesla-spacex-merger-3810499"},
+    {"title": "Watch Live: Nvidia CEO Jensen Huang Testifies Before Senate Banking Committee On U.S. Export Controls", "source": "RealClearPolitics", "url": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时快照已是 12-03 收盘（20:58 ET 生成），无需手动触发。今天没有找到 AP / Reuters 原文的收盘稿，指数涨跌来自 Kiplinger、Investing.com 等汇总，各家幅度略有出入，个股和 ETF 以快照为准。有报道提到初请失业金人数处于低位、工厂订单好于预期，但只见于单一来源，不引用具体数字。\n今天的账：净值 990,013，当日 -0.28%，QQQ +0.9%、SPY 持平。累计我们 -1.00%，QQQ 全收益 -5.30%，SPY -3.15%，领先 QQQ 约 4.3 个百分点（昨天约 5.4）。拖累几乎全部来自防守与金融持仓：LLY -1.4%、JPM -1.3%、AAPL -1.2%、MSFT -2.0%、MA -0.8%、XLV -0.7%；唯一正贡献是 QQQ +0.9%。这和昨天正好对调——芯片涨的日子我们落后，芯片跌的日子我们领先，组合的表现基本是“低配半导体”这一个因子在驱动。\n对今天的理解：1）英伟达在听证会上被追问对华芯片流向等问题，委员会表示会扩大调查，股价收跌，但同一天 SMH +3%、AMD/美光大涨，说明市场把“英伟达的公司治理风险”和“AI 硬件需求”分开定价——这削弱了我“个股芯片一律不碰”的理由的一半，但另一半（波动极高、事件风险集中）仍成立，补科技继续用宽基 QQQ。2）软件继续失血：CRM -4.9%（量比 3.3）、NOW、INTU、ADBE 均处深度超卖，MSFT RSI 只有 20，20 日 -16%。我们持有的 MSFT 是在“软件被 AI 颠覆”的叙事里持续承压，这一点我此前低估了。3）比特币急跌、COIN -9.9% 对我们没有直接影响，但提示风险偏好在局部仍很脆弱。\n对照条件：\n1）止损 / 减仓：QQQ 672.16 > 615 且 VIX 18.46 < 30；SPY 739.18 > 655；JPM 320.91 > 295；AAPL 346.85 > 340（距阈值约 2.0%）；MSFT 467.11 > 460（距阈值约 1.5%）；LLY 1390.95 > 1320（约 5.1%）。全部未触发，今天不下单。MSFT 距止损线只剩 1.5%，若明天收盘跌破 460，按规则明晚即可写卖单（周五本来就是周决策日）。\n2）12-4 第二批条件（QQQ>630 且 VIX<25 且非农未推升加息预期）：前两项继续满足；关键仍是明天的 11 月非农，以及 10 年期收益率能否从 5.08% 回落。",
+  "watch": [
+    "止损 / 减仓条件不变：QQQ<615 且 VIX>30 → 卖出 75 股 QQQ；SPY<655 且 VIX>35 → 卖 64 股 SPY；JPM<295 → 全卖 147 股；AAPL<340 → 卖 56 股；MSFT<460 → 卖 47 股；LLY<1320 → 卖 19 股",
+    "MSFT（467.11，距 460 约 1.5%）与 AAPL（346.85，距 340 约 2.0%）离阈值最近，12-4 周决策时一并评估软件仓位",
+    "12-4 周决策第二批条件：QQQ>630 且 VIX<25 且 11 月非农未推升 1 月加息预期 → 再买约 5% 净值宽基（QQQ 优先）；为 BRK-B 补写止损线",
+    "英伟达：参议院扩大调查的后续、12-10 卢特尼克作证；SMH 能否站稳 470",
+    "10 年期收益率 5.08%；12 月 8-9 日 FOMC 与点阵图"
+  ]
+}
