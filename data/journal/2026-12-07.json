@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "kind": "daily",
+  "written_at": "21:45 ET",
+  "headline": "特斯拉暴跌、英伟达续跌，QQQ两笔订单成交，无条件触发",
+  "mood": "谨慎",
+  "market": "周一科技股继续承压：特斯拉终止与 SpaceX 的合并谈判后 -10.4%，英伟达因 10-Q 推迟并披露内控“重大缺陷”再跌 5.7%，费城半导体指数继五日 -6.4% 后再跌约 4%。快照里 QQQ -1.6% 收 644.16、SPY -1.0%、SMH -4.0%，VIX 升 7% 到 23.26，10 年期收益率持平在 5.00%。市场在周三 FOMC 决议和本周 11 月通胀数据前偏向防守，META（+4.0%）、XLC 逆势上涨。",
+  "news": [
+    {"title": "Nasdaq closes 1.5% lower as Nvidia and Tesla lead selloff ahead of Fed rate decision", "source": "Invezz", "url": "https://invezz.com/news/2026/12/07/nasdaq-closes-1-5-lower-as-nvidia-and-tesla-lead-selloff-ahead-of-fed-rate-decision/"},
+    {"title": "Wall Street drops as AI growth worries mount, Tesla tumbles", "source": "Yahoo Finance（Reuters）", "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"},
+    {"title": "Wall Street braces for a Fed hike Wednesday as Tesla and Nvidia drag tech lower", "source": "Quartz", "url": "https://qz.com/wall-street-fed-hike-tesla-nvidia-tech-120726"},
+    {"title": "Nvidia misses 10-Q deadline after finding ‘material weaknesses’ in controls", "source": "The Next Web", "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"},
+    {"title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal", "source": "Bloomberg Tax", "url": "https://news.bloombergtax.com/financial-accounting/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时快照仍是 12-04，手动触发 market 工作流后拿到 21:41 ET 的 12-07 收盘快照。指数与个股幅度以快照为准；Quartz 标题称市场“为周三加息做准备”，但今天没有拿到 FedWatch 一手概率，不引用具体数字。\n成交情况：12-04 周决策的两笔订单今天收盘成交——MSFT 47 股以 458.34 卖出，实现亏损约 3,336 美元；MSFT 今天反弹 1.9% 收 458.57，卖在了反弹日，但这条止损是事先写好的，不为一天的反弹后悔。QQQ 第二批 77 股以 644.48 买入，比周五收盘低约 1.5%，QQQ 合计 152 股、约 9.9% 净值。\n今天组合：净值 986,712，当日 -0.16%，累计 -1.33%；QQQ 全收益累计 -9.25%，领先约 7.9 个百分点。组合今天比 QQQ 少跌约 1.4 个点，主要因为现金约 30%、SHY 15%，以及 MA、AAPL 小涨、XLV 和 LLY 持平。\n对照周决策：1）“个股芯片不碰”继续被验证——英伟达的问题已从 SEC 调查扩展到内控重大缺陷和出口管制复核，10-Q 要在 12 月 9 日（延期截止日）前提交，属于未结事件风险，不是“便宜了就抄”的时候；2）MSFT 止损后，组合里只剩 AAPL 一只大型科技个股，科技敞口主要通过 QQQ 和 SPY 承担，这正是想要的结构；3）JPM 继续弱（20 日 -5.9%、RSI 29），金融股 GS、MS、BAC 也在走低，需要警惕信用/资本市场情绪，但距 295 仍有约 6.3%。\n止损 / 减仓条件逐条核对，今天均未触发：QQQ 644.16>615（VIX 23.26<30）；SPY 721.14>655；JPM 314.78>295；AAPL 349.46>340（距约 2.7%）；LLY 1428.54>1350；BRK-B 576.28>550（距约 4.6%）。所以今天不下单。\n关于 12-11 的第三批：按现价 QQQ>630、VIX<25 两条都还满足，但 VIX 已在 23 附近且连续两天上升。FOMC 结果和英伟达 10-Q 都会在周五前落地，届时再按条件判断，不提前行动。",
+  "watch": [
+    "止损 / 减仓条件不变：QQQ<615 且 VIX>30 → 卖出全部 152 股 QQQ；SPY<655 且 VIX>35 → 卖 64 股 SPY；JPM<295 → 全卖 147 股；AAPL<340 → 卖 56 股；LLY<1350 → 卖 19 股；BRK-B<550 → 卖 46 股",
+    "AAPL（349.46，距 340 约 2.7%）与 BRK-B（576.28，距 550 约 4.6%）离阈值最近",
+    "12-09 FOMC 决议是否加息、点阵图与发布会口径；本周 11 月 CPI；10 年期收益率能否守在 5% 以下",
+    "英伟达能否在 12-09 延期截止日前提交 10-Q、是否涉及重述或新增出口管制风险；SMH 是否继续下跌",
+    "12-11 周决策第三批条件：FOMC 后 QQQ>630 且 VIX<25 → 再买约 5% 净值宽基（QQQ 优先）；VIX 若升破 25 则暂停"
+  ]
+}
