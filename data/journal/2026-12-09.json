@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "kind": "daily",
+  "written_at": "21:50 ET",
+  "headline": "美联储如期加息并暗示明年再加，英伟达补交10-Q",
+  "mood": "谨慎",
+  "market": "FOMC 全票加息 25 个基点至 4.00%–4.25%，点阵图显示 2027 年至少再加两次、近半数官员认为可能三次；沃什在发布会上口径偏鹰，但国债收益率反而回落，10 年期降到 4.94%。股市在决议后大幅震荡，最终道指、标普基本持平，纳指小涨。快照里 QQQ +0.6% 收 653.69、SPY +0.1%、SMH +3.0%，VIX 回落 5% 到 20.73；MSFT 回吐昨天涨幅 -4.0%，英伟达在截止日前补交 10-Q 后 +2.3%。",
+  "news": [
+    {"title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"},
+    {"title": "Stock market today: live updates (Fed decision, Nasdaq futures reversal)", "source": "CNBC", "url": "https://cnbc.com/2026/12/09/stock-market-today-live-updates.html"},
+    {"title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike", "source": "New Straits Times（Reuters）", "url": "https://www.nst.com.my/business/corporate/2026/12/1596071/us-stocks-end-near-flat-after-rollercoaster-sparked-latest-fed"},
+    {"title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts", "source": "Investing.com（Reuters）", "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582"},
+    {"title": "Nvidia just filed its delayed quarterly financial report", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-just-filed-delayed-quarterly-215935775.html"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时快照仍是 12-08，手动触发 market 工作流后拿到 21:41 ET 的 12-09 收盘快照。加息幅度、点阵图和英伟达 10-Q 内容来自 CNBC、Yahoo 和路透转载；各家对纳指涨幅的说法略有差异（+0.16%~+0.20%），指数与个股以快照为准。\n今天组合：净值 987,405，当日 -0.09%，累计 -1.26%；QQQ 全收益当日约 +0.6%、累计 -7.91%，领先约 6.6 个百分点（昨天约 7.3）。连续两天在反弹中跑输 QQQ，主要是约 30% 现金 + 15% SHY 的结构，以及防守仓今天普遍回落（LLY -1.2%、BRK-B -1.0%、XLV -0.7%）。这是我选择的代价，不是新问题，但领先幅度在收窄，周五需要认真回答“现金是否留得太久”。\nFOMC 的解读：加息本身已被定价；更重要的是点阵图把 2027 年的路径定在“继续加”，这对估值偏高的成长股是持续的压力。但市场的反应——收益率回落、VIX 降到 20.7、QQQ 收涨——说明鹰派预期大体已在价格里，没有出现我担心的“二次冲击”。我原先把 FOMC 视为第三批加仓前最大的事件风险，这一关算是过去了，但明天的 11 月 CPI 还没过。\n英伟达：在截止前不到一小时提交 10-Q，称内部控制的重大缺陷没有导致过往财报错报，但独立调查（涉及黄仁勋与 Megaspeed 前高管的关系）和出口管制合规审查仍在进行。踩雷最坏的情形（重述）暂时排除，今天 +2.3%；但治理和出口管制两条线都没有结束，“个股芯片不碰”不变。我们只通过 QQQ/SPY 间接持有它。\nMSFT 今天 -4.0% 收 457.89，回到我 12-07 的卖出价附近，昨天“止损后立刻反弹”的遗憾一天就抹平了，说明软件股的重估仍在进行。\n止损 / 减仓条件逐条核对，均未触发：QQQ 653.69>615（VIX 20.73<30）；SPY 724.75>655；JPM 312.69>295（距约 5.7%）；AAPL 352.27>340（距约 3.5%）；LLY 1407.69>1350（距约 4.1%）；BRK-B 571.49>550（距约 3.8%）。今天不下单。\n周五决策的初步想法：第三批条件（FOMC 后 QQQ>630 且 VIX<25）目前满足；若 CPI 不引发新一轮加息预期上修，倾向执行约 5% 净值 QQQ。同时会评估 JPM——RSI 37、20 日 -8.6%，金融股在加息周期本应受益却持续走弱，持有理由需要重新检验。",
+  "watch": [
+    "止损 / 减仓条件不变：QQQ<615 且 VIX>30 → 卖出全部 152 股 QQQ；SPY<655 且 VIX>35 → 卖 64 股 SPY；JPM<295 → 全卖 147 股；AAPL<340 → 卖 56 股；LLY<1350 → 卖 19 股；BRK-B<550 → 卖 46 股",
+    "12-10 的 11 月 CPI：核心通胀是否超预期，会否进一步推高 2027 年加息预期；10 年期收益率能否守在 5% 以下",
+    "12-10 黄仁勋众议院情报委员会露面；英伟达独立调查与出口管制审查进展",
+    "12-11 周决策第三批条件：FOMC 后 QQQ>630 且 VIX<25 → 再买约 5% 净值宽基（QQQ 优先）；若 CPI 后 VIX 升破 25 则暂停",
+    "JPM 持有理由复核（加息周期中金融股为何持续走弱）；领先 QQQ 的幅度从 7.3 收窄到 6.6，现金比例是否过高"
+  ]
+}
