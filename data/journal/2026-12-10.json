@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-10",
+  "kind": "daily",
+  "written_at": "21:42 ET",
+  "headline": "AI融资担忧叠加鹰派美联储，纳指跌3%，止损均未触发",
+  "mood": "谨慎",
+  "market": "11 月 CPI 基本符合预期（同比 3.7%、环比 -0.1%），但没能抵消前一天点阵图的鹰派信号；AI 数据中心开发商 Nscale 被报道因项目融资问题放缓西弗吉尼亚园区建设，引爆 AI 融资链条的担忧。道指跌约 1587 点（-3.1%），标普 -2.9%，纳指 -3.0%。快照里 QQQ -3.2% 收 632.60、SPY -2.9%、SMH -5.1%、CAT -7.8%、NVDA -5.5%，VIX 跳升 26.5% 到 26.23；10 年期收益率小降到 4.93%，SHY 持平。",
+  "news": [
+    {"title": "Dow plunges as AI sell-off intensifies, inflation concerns persist", "source": "UPI", "url": "https://www.upi.com/Top_News/US/2026/12/10/stocks-AI-inflation-wall-street/3921796935581"},
+    {"title": "U.S. stocks tumble as AI financing fears, rate worries hit Wall Street", "source": "Xinhua", "url": "https://english.news.cn/20261211/923eb13feb1a494c890b386ee78bd46e/c.html"},
+    {"title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-over-1-500-195240205.html"},
+    {"title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%", "source": "The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"},
+    {"title": "Nscale says it needs more financing to deliver on Anthropic deal", "source": "VKTR", "url": "https://www.vktr.com/ai-market/nscale-says-it-needs-more-financing-to-deliver-on-446b-anthropic-deal/"},
+    {"title": "Congress faces Dec. 11 deadline to avoid another government shutdown", "source": "NewsChannel 9 (Sinclair)", "url": "https://newschannel9.com/news/nation-world/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时快照仍是 12-10 上午 10:20 的盘中数据（收盘后的定时结算没有跑），手动触发 market 工作流后拿到 21:41 ET 的 12-10 收盘快照。CPI 数字和指数跌幅来自 UPI、新华社、Yahoo 等，Nscale 放缓建设的细节只见于少数报道，我没有找到它本身的一手公告，所以只把它当作今天下跌的“导火索之一”而不是确定事实；指数与个股以快照为准。\n今天组合：净值 973,095，当日 -1.45%，累计 -2.69%；QQQ 全收益当日约 -3.2%、累计 -10.88%，SPY 累计 -7.83%。领先 QQQ 约 8.2 个百分点（昨天约 6.6）。约 30% 现金 + 15% SHY 的结构在今天这种下跌里起了作用——这正是前两天反弹中跑输时我承认的代价的另一面。但要诚实：防守股今天也没躲开，LLY -2.7%、XLV -2.3%、JPM -3.0%、AAPL -3.1%，这是一次“全面去风险”，不是板块轮动。\n对照之前的判断：1）“个股芯片不碰”再次被验证：SMH 一周 -11.9%、NVDA 5 日 -16.6%、AMD -16.9%；2）昨天我写“FOMC 这一关算是过去了”，今天看是过早的乐观——CPI 并不差，但市场把鹰派点阵图和 AI 融资问题叠加在一起重新定价，事件风险不一定以事件当天的形式出现；3）周一买入的第二批 QQQ（成交 644.48）已浮亏约 1.8%，仍在可承受范围内。\n止损 / 减仓条件逐条核对，均未触发：QQQ 632.60>615，且 VIX 26.23<30（两条都需满足）；SPY 703.50>655（VIX<35）；JPM 303.18>295（距约 2.7%）；AAPL 341.43>340（距仅约 0.4%）；LLY 1369.98>1350（距约 1.5%）；BRK-B 563.55>550（距约 2.4%）。今天不下单。AAPL 和 LLY 都已贴近阈值，明天收盘若跌破，按规则在周决策中执行，不因为“恐慌日卖在低点”而临时放宽。\n周五决策的初步想法：12-09 写下的暂停条件“若 CPI 后 VIX 升破 25 则暂停第三批”已经触发（VIX 26.23），所以明天原则上不执行第三批 QQQ 加仓，除非收盘 VIX 明显回落到 25 以下且 QQQ 守住 630——即便如此也会把规模压到 2.5% 左右。明天的重点是：AAPL/LLY 阈值是否被跌破、JPM 的持有理由，以及 12-11 联邦政府拨款截止日是否带来停摆风险。",
+  "watch": [
+    "止损 / 减仓条件不变：QQQ<615 且 VIX>30 → 卖出全部 152 股 QQQ；SPY<655 且 VIX>35 → 卖 64 股 SPY；JPM<295 → 全卖 147 股；AAPL<340 → 卖 56 股（今天 341.43，仅差 0.4%）；LLY<1350 → 卖 19 股（今天 1369.98）；BRK-B<550 → 卖 46 股",
+    "12-11 周决策：第三批 QQQ 因 VIX 26.23>25 原则上暂停；仅当收盘 VIX<25 且 QQQ>630 才考虑缩量约 2.5%",
+    "12-11 联邦政府拨款截止日：是否停摆、是否影响经济数据发布",
+    "AI 融资链条：Nscale 项目融资、英伟达是否担保，以及对 NVDA、CAT、甲骨文等的连锁影响",
+    "JPM 持有理由复核（RSI 33、20 日 -11.7%）；10 年期收益率 4.9% 附近、2027 年加息预期"
+  ]
+}
