@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "kind": "weekly",
+  "written_at": "21:45 ET",
+  "headline": "AAPL跌破340执行减半，VIX回落到25下，缩量补2.5%QQQ",
+  "mood": "谨慎",
+  "market": "周四大跌后芯片股反弹：博通在上调 AI 芯片指引后大涨 8.7%，SMH +3.3%、英伟达 +1.6%，QQQ +1.3% 收 640.57，SPY 仅 +0.3%。能源板块大跌（XOM -5.3%、CVX -5.5%、XLE -4.8%），我没有找到可靠的原因报道；公用事业也跌 2.5%。VIX 回落 11% 到 23.25，10 年期收益率约 4.88%。参议院以 82 比 14 通过临时拨款，把联邦政府资金延长到 2027 年 3 月 19 日，在截止前约三小时避免了停摆。",
+  "news": [
+    {"title": "Senate passes stopgap bill to extend government funding, averting a shutdown", "source": "NPR（KPBS 转载）", "url": "https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"},
+    {"title": "Stocks making the biggest moves Friday: Broadcom, United Airlines, CoreWeave, Principal Financial & more", "source": "CNBC", "url": "https://cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html"},
+    {"title": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples", "source": "StockAnalysis", "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"},
+    {"title": "Stopgap funding bill to avert government shutdown clears early Senate vote", "source": "Government Executive", "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时快照是 12-11 上午 11:20 的盘中数据，手动触发 market 工作流后拿到 21:41 ET 的 12-11 收盘快照。博通、英伟达涨幅以快照为准；能源股大跌今天没查到可靠原因，只记录现象，不编故事。\n本周复盘：净值 974,215，本周 -1.43%（12-04 为 988,326），累计 -2.58%；QQQ 本周约 -2.1%（654.41→640.57），全收益累计 -9.75%；SPY 累计 -7.59%。领先 QQQ 约 7.2 个百分点（上周五约 6.6），最大回撤仍是 -4.65%（QQQ -16.1%）。本周跑赢 QQQ 约 0.7 个点，几乎全部来自周四大跌时约 30% 现金 + 15% SHY 的缓冲；而在周二、周三的反弹里我们连续跑输。\n判断对的：1）“个股芯片不碰”：SMH 一周 -3.1%、英伟达 -8.1%（20 日 -23%），10-Q 补交后治理与出口管制两条线仍未了结；2）MSFT 止损：12-07 以 458.34 卖出，今天收 439.91，比卖出价再低约 4%，中间一天的反弹并没有改变方向；3）第二批 QQQ 按条件执行、第三批按 VIX>25 的暂停条件推迟——没有在周四 -3% 前加仓。\n判断错的：1）12-09 写“FOMC 这一关算是过去了”，结果周四鹰派点阵图和 AI 融资担忧叠加，三大指数跌约 3%；事件风险不一定在事件当天兑现。2）防守仓的“防守”比预想的弱：本周 LLY -3.5%、XLV -3.2%、BRK-B -3.6%、JPM -4.7%，在全面去风险时它们并不能抵消多少。3）AAPL：我把它当作组合里唯一的大型科技个股留着，但它本周 -2.1%、今天收 338.65，跌破了 12-04 写下的 340 阈值。\n本周决策：\n1）卖出 56 股 AAPL（约一半，约 1.9 万美元）。条件“AAPL 收盘跌破 340 → 卖出一半 56 股”今天触发，执行。差距只有 0.4%，但规则就是规则——不因为“只差一点”就放宽。剩余 57 股的止损设在 320（约 -5.5%）。\n2）买入约 2.5% 净值（2.5 万美元）QQQ，第三批缩量。对照 12-10 写下的条件：“仅当收盘 VIX<25 且 QQQ>630 才考虑缩量约 2.5%”——VIX 23.25<25 ✓，QQQ 640.57>630 ✓。为什么买：组合相对 QQQ 的最大风险仍是科技敞口不足（卖出半数 AAPL 后，科技主要靠 QQQ 约 12.5% 和 SPY 里的一部分），而 FOMC、CPI、停摆三个事件都已落地，博通的指引给 AI 需求面提供了一个正面数据点。为什么只买一半：VIX 仍在 23 而且 5 日 +7%，周四的下跌说明 AI 融资链条的担忧没有消散，这次按自己写下的“缩量”执行，而不是今天反弹后临时放大。用 AAPL 卖出的钱和现金买 QQQ，相当于把单一股票风险换成宽基，科技权重基本不减。\n3）不动的：SHY 15% 保留——美联储点阵图指向 2027 年继续加息，现在不急于拉长久期，IEF 的评估推迟；JPM（302.90，距 295 约 2.6%）持有理由确实在变弱（20 日 -11.6%，金融板块普遍走弱），但止损线已经很近，让规则替我做决定，不提前卖；LLY、MA、BRK-B、XLV 继续持有。\n交易后大致结构：现金约 30%、SHY 15%、SPY 14%、QQQ 约 12.5%，其余为 LLY、MA、BRK-B、XLV、JPM、AAPL（约 2%）。现金依然偏多，我承认这在反弹中会持续拖累；下周如果 VIX 继续回落，第四批的门槛写在下面。\n下周计划（12-18 周决策）：1）若 QQQ 守在 625 以上且 VIX<22，考虑第四批约 5% 净值宽基（QQQ 优先）；VIX 若回到 25 以上则暂停；2）若 JPM 跌破 295 按规则清仓，届时考虑把金融敞口换成 V 或保留现金；3）个股芯片与软件继续不碰；4）12 月 18 日是季度期权到期日，波动可能放大。",
+  "watch": [
+    "QQQ 收盘跌破 615 且 VIX>30 → 卖出全部 QQQ（含 12-14 成交的第三批）",
+    "SPY 收盘跌破 655 且 VIX>35 → 卖出 64 股 SPY（约三分之一）",
+    "JPM 收盘跌破 295 → 全部卖出 147 股（12-11 收 302.90，距约 2.6%）",
+    "AAPL 收盘跌破 320 → 卖出剩余 57 股（本次卖出 56 股后）",
+    "LLY 收盘跌破 1350 → 卖出一半 19 股（12-11 收 1374.86，距约 1.8%）",
+    "BRK-B 收盘跌破 550 → 卖出一半 46 股（12-11 收 560.72，距约 1.9%）",
+    "12-18 周决策第四批条件：QQQ>625 且 VIX<22 → 再买约 5% 净值宽基（QQQ 优先）；VIX>25 则暂停",
+    "AI 融资链条（OpenAI 收入、Nscale 等数据中心项目）、英伟达独立调查与出口管制审查；博通指引能否稳住芯片情绪",
+    "能源股 12-11 大跌的原因与油价走势；10 年期收益率与 2027 年加息预期"
+  ]
+}
