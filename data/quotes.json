@@ -1,4 +1,4 @@
-{"updated_at": "2026-12-14T21:41-05:00", "state": "after","q":{
+{"updated_at": "2026-12-15T05:48-05:00", "state": "pre","q":{
 "SPY":["State Street SPDR S&P 500 ETF Trust",697.43,705.29,1797282000],
 "QQQ":["Invesco QQQ Trust",631.8,640.57,1797282000],
 "IWM":["iShares Russell 2000 ETF",260.92,263.25,1797282000],
@@ -26,7 +26,7 @@
 "NVDA":["NVIDIA Corporation",123.62,127.53,1797282000],
 "AMZN":["Amazon.com, Inc.",253.28,252.39,1797282001],
 "GOOGL":["Alphabet Inc.",266.59,268.85,1797282001],
-"META":["Meta Platforms, Inc.",659.14,687.34,1797282001],
+"META":["Meta Platforms, Inc.",659.14,686.815,1797282001],
 "TSLA":["Tesla, Inc.",362.57,349.17,1797282000],
 "AVGO":["Broadcom Inc.",348.12,350.8,1797282001],
 "BRK-B":["Berkshire Hathaway Inc.",561.38,560.72,1797282002],
@@ -211,7 +211,7 @@
 "DAL":["Delta Air Lines, Inc.",81.72,85.58,1797282002],
 "UAL":["United Airlines Holdings, Inc.",108.84,113.19,1797282000],
 "DKNG":["DraftKings Inc.",16.07,16.54,1797282001],
-"EA":["Electronic Arts Inc",209.7,null,1785873600],
+"EA":["Electronic Arts Inc",209.7,0.0,1785873600],
 "TTWO":["Take-Two Interactive Software, Inc.",210.15,231.96,1797282000],
 "NVO":["Novo Nordisk A/S",39.51,40.67,1797282002],
 "AZN":["AstraZeneca PLC",180.5,184.69,1797282002],
