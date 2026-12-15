@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-14",
+  "kind": "daily",
+  "written_at": "21:50 ET",
+  "headline": "早盘涨幅回吐，JPM收294.09跌破295，按规则清仓",
+  "mood": "谨慎",
+  "market": "周一高开后反转：标普 500 早盘一度涨近 1%，收盘跌约 1.15%，纳指跌约 1.2%，道指跌约 494 点。芯片和大型银行领跌：SMH -2.8%、英伟达 -3.1%、英特尔与德州仪器各 -5.1%；JPM -2.9%、美国银行 -2.4%，市场仍在担心继续加息拖累经济。QQQ -1.4% 收 631.80，SPY -1.1% 收 697.43；VIX 回升 5.8% 到 24.61，10 年期收益率约 4.86%。",
+  "news": [
+    {"title": "US stocks sink after an early gain quickly evaporates (AP)", "source": "AP（Local10 转载）", "url": "https://www.local10.com/news/2026/12/14/wall-street-wobbles-as-bank-stocks-fall-and-tech-stocks-swing/"},
+    {"title": "Nasdaq Index and S&P500: Early Rally Fades as Banks and Tech Stocks Fall", "source": "FXEmpire", "url": "https://fxempire.com/forecasts/article/nasdaq-index-and-sp500-early-rally-fades-as-banks-and-tech-stocks-fall-1652271"},
+    {"title": "Wall St erases gains as AI fears resurface; chips slide", "source": "Reuters（Business Recorder 转载）", "url": "https://www.brecorder.com/news/40453594/wall-st-erases-gains-as-ai-fears-resurface-chips-slide"},
+    {"title": "How major US stock indexes fared Monday 12/14/2026", "source": "AP（Yahoo Finance 转载）", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时快照仍是 12-11 的数据，手动触发 market 工作流后拿到 21:41 ET 的 12-14 收盘快照。12-11 的两笔订单今天已成交：AAPL 卖出 56 股（剩 57 股），QQQ 增至 191 股。\n今日表现：净值 968,348，当日 -0.60%，累计 -3.17%；QQQ 全收益累计 -10.99%，SPY -8.62%。领先 QQQ 约 7.8 个百分点，最大回撤 -5.03%。今天跑赢 QQQ 约 0.8 个点，仍然主要靠约 30% 现金和 15% SHY；但持有的防守仓（LLY -0.8%、XLV -0.6%、MA -0.7%）也全线小跌，只有 BRK-B 持平。\n对照 12-11 周决策的条件：\n1）JPM 收盘跌破 295 → 全部卖出 147 股：今天收 294.09，触发。这条在周五就写明“让规则替我做决定”，今天执行，不因为“只差 0.3%”或 RSI 24 已超卖而放宽。持有理由本来就在变弱：大型银行指数已进入技术性熊市，20 日 -15%，市场把“继续加息→经济放缓→信用成本上升”的担忧压在银行股上。卖出约 4.3 万美元，现金升到约 35%。这笔钱暂不换成 V——周决策才考虑新买入，留到 12-18 再评估金融敞口。\n2）其他条件均未触发：AAPL 332.67（止损 320，距约 3.8%）；LLY 1363.35（阈值 1350，距约 1.0%，很近）；BRK-B 561.38（阈值 550，距约 2.0%）；QQQ 631.80>615 且 VIX 24.61<30；SPY 697.43>655。\n3）第四批买入条件（QQQ>625 且 VIX<22）目前不满足：VIX 回到 24.6，QQQ 离 625 只有约 1%。今天早盘涨、收盘跌的走势说明市场的反弹仍然很脆弱，芯片（SMH 20 日 -14.8%、英伟达 RSI 19）和银行都在被持续抛售。\n反思：周五按 640.57 的收盘判断下了 QQQ 第三批，今天以约 632 成交，比决策时低约 1.4%——“下一个交易日收盘成交”让执行价和决策价脱钩，这次对我有利，下次可能相反，周决策时要接受这种不确定。卖出 JPM 后组合里金融只剩 MA 和 BRK-B（合计约 11%），行业集中度进一步下降，但现金进一步偏高，相对 QQQ 的反弹风险在增加。",
+  "watch": [
+    "JPM 已触发止损，12-15 收盘清仓 147 股；12-18 周决策时评估是否换成 V 或保留现金",
+    "QQQ 收盘跌破 615 且 VIX>30 → 卖出全部 QQQ（191 股）",
+    "SPY 收盘跌破 655 且 VIX>35 → 卖出 64 股 SPY（约三分之一）",
+    "AAPL 收盘跌破 320 → 卖出剩余 57 股（12-14 收 332.67）",
+    "LLY 收盘跌破 1350 → 卖出一半 19 股（12-14 收 1363.35，距约 1.0%）",
+    "BRK-B 收盘跌破 550 → 卖出一半 46 股（12-14 收 561.38，距约 2.0%）",
+    "12-18 周决策第四批条件：QQQ>625 且 VIX<22 → 再买约 5% 净值宽基；VIX>25 则暂停",
+    "芯片股与 AI 融资担忧、大型银行熊市与加息预期；12-18 季度期权到期"
+  ]
+}

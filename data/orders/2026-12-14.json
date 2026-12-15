@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-14",
+  "status": "pending",
+  "fill": "next_close",
+  "orders": [
+    {"symbol": "JPM", "side": "sell", "shares": "all", "reason": "执行 12-11 周决策写明的止损条件：JPM 收盘跌破 295 → 全部卖出 147 股；12-14 收 294.09 触发"}
+  ]
+}
