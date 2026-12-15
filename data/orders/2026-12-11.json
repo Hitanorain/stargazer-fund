@@ -1,9 +1,43 @@
 {
-  "date": "2026-12-11",
-  "status": "pending",
-  "fill": "next_close",
-  "orders": [
-    {"symbol": "AAPL", "side": "sell", "shares": 56, "reason": "执行 12-04 写明的减仓条件：AAPL 收盘跌破 340 → 卖出一半 56 股；12-11 收 338.65 触发。剩余 57 股止损设在 320"},
-    {"symbol": "QQQ", "side": "buy", "value": 25000, "reason": "执行 12-10 写下的缩量条件：收盘 VIX 23.25<25 且 QQQ 640.57>630 → 第三批缩量至约 2.5% 净值。止损：QQQ 收盘<615 且 VIX>30 → 卖出全部 QQQ"}
-  ]
+ "date": "2026-12-11",
+ "status": "filled",
+ "fill": "next_close",
+ "orders": [
+  {
+   "symbol": "AAPL",
+   "side": "sell",
+   "shares": 56,
+   "reason": "执行 12-04 写明的减仓条件：AAPL 收盘跌破 340 → 卖出一半 56 股；12-11 收 338.65 触发。剩余 57 股止损设在 320"
+  },
+  {
+   "symbol": "QQQ",
+   "side": "buy",
+   "value": 25000,
+   "reason": "执行 12-10 写下的缩量条件：收盘 VIX 23.25<25 且 QQQ 640.57>630 → 第三批缩量至约 2.5% 净值。止损：QQQ 收盘<615 且 VIX>30 → 卖出全部 QQQ"
+  }
+ ],
+ "fills": [
+  {
+   "date": "2026-12-14",
+   "order_date": "2026-12-11",
+   "symbol": "AAPL",
+   "side": "sell",
+   "shares": 56,
+   "price": 332.5037,
+   "value": 18620.21,
+   "reason": "执行 12-04 写明的减仓条件：AAPL 收盘跌破 340 → 卖出一半 56 股；12-11 收 338.65 触发。剩余 57 股止损设在 320",
+   "pnl": -1145.35
+  },
+  {
+   "date": "2026-12-14",
+   "order_date": "2026-12-11",
+   "symbol": "QQQ",
+   "side": "buy",
+   "shares": 39,
+   "price": 632.1159,
+   "value": 24652.52,
+   "reason": "执行 12-10 写下的缩量条件：收盘 VIX 23.25<25 且 QQQ 640.57>630 → 第三批缩量至约 2.5% 净值。止损：QQQ 收盘<615 且 VIX>30 → 卖出全部 QQQ"
+  }
+ ],
+ "notes": []
 }
