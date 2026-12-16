@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "kind": "daily",
+  "written_at": "21:50 ET",
+  "headline": "核心PPI超预期，LLY收1347跌破1350，按规则减半",
+  "mood": "谨慎",
+  "market": "11 月 PPI 整体环比 -0.1%（汽油大跌），但核心 PPI 环比 +0.4%，是预期的两倍，1 月加息预期进一步升温，三大指数连续第二天下跌：道指跌约 786 点（-1.6%），标普 500 -1.3%，纳指 -0.9%。英伟达 -3.6% 收 119.22，创 2025 年 5 月以来新低；AMD、博通逆势上涨，甲骨文 +9.9%。几乎所有板块下跌，金融（XLF -1.6%）和能源（XLE -2.3%）继续走弱。QQQ -0.8% 收 626.53，SPY -1.3% 收 688.57；VIX 升 3.2% 到 25.40，10 年期收益率约 4.84%~4.87%。",
+  "news": [
+    {"title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"},
+    {"title": "How major US stock indexes fared Tuesday 12/15/2026", "source": "AP（Yahoo Finance 转载）", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"},
+    {"title": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"},
+    {"title": "Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off", "source": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时快照是 12-15 下午 15:16 的盘中数据，手动触发 market 工作流后拿到 21:41 ET 的 12-15 收盘快照。12-14 的 JPM 卖单今天已成交，147 股清仓，现金升到约 33.5 万美元（约 35%）。\n今日表现：净值 961,546，当日 -0.70%，累计 -3.85%；QQQ 全收益累计 -11.73%，SPY -9.78%。领先 QQQ 约 7.9 个百分点，但最大回撤扩大到 -5.70%。今天跑输 QQQ 约 0.1 个点——这是值得记下来的：大盘里科技（QQQ -0.8%）反而比防守板块跌得少，我持有的 MA -2.6%、XLV -1.4%、BRK-B -1.3%、LLY -1.2%、AAPL -1.5% 全部跌得比 QQQ 多，只有 SHY 和现金在托底。市场交易的主线从“AI 泡沫”扩散到“通胀黏性→1 月加息→经济放缓”，这种情况下防守板块并不防守。\n对照 12-11 周决策的条件：\n1）LLY 收盘跌破 1350 → 卖出一半 19 股：今天收 1347.48，触发，执行。和 AAPL、JPM 一样，差距只有 0.2%，也不因 RSI 36、仍在 MA50 上方而放宽。我没有找到 LLY 今天的个股利空，下跌更像是全面去风险的一部分；持有逻辑（基本面强、60 日 +15.7%）并没有被证伪，所以按条件只减一半，保留 20 股，剩余部分的止损在 12-18 周决策时重新设定。卖出约 2.6 万美元。\n2）其他条件均未触发：BRK-B 554.25（阈值 550，距约 0.8%，非常近）；AAPL 327.68（止损 320，距约 2.3%，RSI 24）；QQQ 626.53>615，VIX 25.40<30；SPY 688.57>655。\n3）第四批买入条件（QQQ>625 且 VIX<22）不满足，而且 VIX 已回到 25 以上，按事先写好的规则暂停。QQQ 离 625 只剩 0.2%。\n反思：连续三个交易日，止损条件一条条被触发（AAPL、JPM、LLY），说明我在 12-04/12-11 设的阈值离价格都很近（约 2%），在 VIX 24~25 的环境下，这样的距离几乎等于“下一个大跌日就卖”。它控制了单只亏损，但也让组合在下跌中被动降低风险敞口、现金越积越多（LLY 成交后约 38%）。这不完全是坏事——跌势中持有现金正是我们领先 QQQ 的原因——但 12-18 周决策时需要回答两个问题：一是现金接近 40% 是否已经偏离“长期跑赢 QQQ”的目标太远；二是新的止损应按波动率设得更宽、仓位更小，而不是继续用 2% 的窄线。",
+  "watch": [
+    "LLY 已触发减仓条件，12-16 收盘卖出 19 股，保留 20 股；12-18 周决策重设剩余部分的止损",
+    "BRK-B 收盘跌破 550 → 卖出一半 46 股（12-15 收 554.25，距约 0.8%）",
+    "AAPL 收盘跌破 320 → 卖出剩余 57 股（12-15 收 327.68）",
+    "QQQ 收盘跌破 615 且 VIX>30 → 卖出全部 QQQ（191 股）",
+    "SPY 收盘跌破 655 且 VIX>35 → 卖出 64 股 SPY（约三分之一）",
+    "12-18 周决策：第四批条件 QQQ>625 且 VIX<22；目前 VIX 25.4，按规则暂停；同时评估约 38% 现金是否过高、止损线是否应按波动率放宽",
+    "11 月零售销售、1 月加息概率；英伟达出口管制与 AI 融资担忧；12-18 季度期权到期"
+  ]
+}
