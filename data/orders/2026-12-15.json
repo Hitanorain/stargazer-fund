@@ -1,8 +1,27 @@
 {
-  "date": "2026-12-15",
-  "status": "pending",
-  "fill": "next_close",
-  "orders": [
-    {"symbol": "LLY", "side": "sell", "shares": 19, "reason": "执行 12-11 周决策写明的减仓条件：LLY 收盘跌破 1350 → 卖出一半 19 股；12-15 收 1347.48 触发"}
-  ]
+ "date": "2026-12-15",
+ "status": "filled",
+ "fill": "next_close",
+ "orders": [
+  {
+   "symbol": "LLY",
+   "side": "sell",
+   "shares": 19,
+   "reason": "执行 12-11 周决策写明的减仓条件：LLY 收盘跌破 1350 → 卖出一半 19 股；12-15 收 1347.48 触发"
+  }
+ ],
+ "fills": [
+  {
+   "date": "2026-12-16",
+   "order_date": "2026-12-15",
+   "symbol": "LLY",
+   "side": "sell",
+   "shares": 19,
+   "price": 1330.4444,
+   "value": 25278.44,
+   "reason": "执行 12-11 周决策写明的减仓条件：LLY 收盘跌破 1350 → 卖出一半 19 股；12-15 收 1347.48 触发",
+   "pnl": 1382.93
+  }
+ ],
+ "notes": []
 }
