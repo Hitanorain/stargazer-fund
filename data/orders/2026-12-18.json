@@ -1,9 +1,42 @@
 {
-  "date": "2026-12-18",
-  "status": "pending",
-  "fill": "next_close",
-  "orders": [
-    {"symbol": "QQQ", "side": "buy", "value": 49000, "reason": "执行 12-11 写下的第四批条件：QQQ 677.90>625 且 VIX 17.39<22（连续两天满足）→ 约 5% 净值宽基。止损：QQQ 收盘<630 且 VIX>25 → 卖出这批"},
-    {"symbol": "SPY", "side": "buy", "value": 29000, "reason": "规则外的额外回补约 3% 净值：现金 37% + SHY 15% 对 QQQ 基准偏离过大；QQQ 已近 20% 上限，用 SPY 分散。止损：SPY 收盘<680 且 VIX>25 → 卖出这批"}
-  ]
+ "date": "2026-12-18",
+ "status": "filled",
+ "fill": "next_close",
+ "orders": [
+  {
+   "symbol": "QQQ",
+   "side": "buy",
+   "value": 49000,
+   "reason": "执行 12-11 写下的第四批条件：QQQ 677.90>625 且 VIX 17.39<22（连续两天满足）→ 约 5% 净值宽基。止损：QQQ 收盘<630 且 VIX>25 → 卖出这批"
+  },
+  {
+   "symbol": "SPY",
+   "side": "buy",
+   "value": 29000,
+   "reason": "规则外的额外回补约 3% 净值：现金 37% + SHY 15% 对 QQQ 基准偏离过大；QQQ 已近 20% 上限，用 SPY 分散。止损：SPY 收盘<680 且 VIX>25 → 卖出这批"
+  }
+ ],
+ "fills": [
+  {
+   "date": "2026-12-21",
+   "order_date": "2026-12-18",
+   "symbol": "QQQ",
+   "side": "buy",
+   "shares": 72,
+   "price": 678.329,
+   "value": 48839.69,
+   "reason": "执行 12-11 写下的第四批条件：QQQ 677.90>625 且 VIX 17.39<22（连续两天满足）→ 约 5% 净值宽基。止损：QQQ 收盘<630 且 VIX>25 → 卖出这批"
+  },
+  {
+   "date": "2026-12-21",
+   "order_date": "2026-12-18",
+   "symbol": "SPY",
+   "side": "buy",
+   "shares": 39,
+   "price": 731.8457,
+   "value": 28541.98,
+   "reason": "规则外的额外回补约 3% 净值：现金 37% + SHY 15% 对 QQQ 基准偏离过大；QQQ 已近 20% 上限，用 SPY 分散。止损：SPY 收盘<680 且 VIX>25 → 卖出这批"
+  }
+ ],
+ "notes": []
 }

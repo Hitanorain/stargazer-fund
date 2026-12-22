@@ -12,5 +12,19 @@
   "shares": 47,
   "per_share": 0.98,
   "amount": 46.06
+ },
+ {
+  "date": "2026-12-21",
+  "symbol": "XLV",
+  "shares": 282,
+  "per_share": 0.714,
+  "amount": 201.35
+ },
+ {
+  "date": "2026-12-21",
+  "symbol": "QQQ",
+  "shares": 191,
+  "per_share": 1.181,
+  "amount": 225.57
  }
 ]
