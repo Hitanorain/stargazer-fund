@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-24",
+  "kind": "daily",
+  "written_at": "21:45 ET",
+  "headline": "平安夜半日市小涨，特朗普表态将签芯片出口管制",
+  "mood": "偏多",
+  "market": "圣诞前半日市（13:00 ET 收盘）美股继续上涨，成交清淡（SPY 量比 0.51、QQQ 0.39）：标普 500 约 +0.7% 收 7431，道指约 +0.9% 收 50539，纳指综指约 +0.6%。SPY +0.8% 收 740.23，QQQ +0.5% 收 680.84。涨势以支付、通信、医药和防守板块为主（MA +1.8%、V +1.5%、XLC +1.2%、LLY +1.5%），半导体再度走弱（SMH -0.7%、MU -1.4%、AMAT -1.5%、LRCX -1.2%）——有报道称特朗普表示将签署 AI 芯片出口管制法案。VIX 再降 5.5% 到 14.82，10 年期收益率持平约 5.03%，美元指数 -0.3%。",
+  "news": [
+    {"title": "Stock Market Today, December 24, 2026: US Stocks Close Higher on Christmas Eve", "source": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"},
+    {"title": "S&P 500 climbs 0.71% to 7,430.93 as Nasdaq and Dow extend two-session winning streak", "source": "CEO Economy", "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"},
+    {"title": "Wall Street Closes Higher and Dollar Slips as Trump Says He Will Sign AI Chip Export Crackdown", "source": "Political.org", "url": "https://political.org/2026/12/24/wall-street-closes-higher-and-dollar-slips-as-trump-says-he-will-sign-ai-chip-export-crackdown/"}
+  ],
+  "thinking": "运行说明：21:40 ET 运行时仓库快照已是 12-24 收盘后（21:39 ET）的数据，无需触发工作流。今天的搜索只找到中小型媒体的收盘综述，指数点位几家一致，可以采用；“特朗普表示将签署 AI 芯片出口管制法案”目前只看到单一来源的标题，按参考处理，但它和快照里芯片股逆势下跌的方向一致。\n今日表现：净值 991,240，当日 +0.47%，累计 -0.88%；QQQ 全收益累计 -3.91%，SPY -3.02%。领先 QQQ 约 3.0 个百分点，和昨天（约 3.1）基本持平。今天我们和 QQQ 涨幅相当，原因是组合里的 MA（+1.8%）、LLY（+1.5%）、XLV（+1.0%）这些非科技仓位跑赢了被芯片拖累的 QQQ——这是少有的分散带来正贡献、而不是拖后腿的一天。\n复盘：连续三天，芯片板块围绕同一个政策议题来回摆动（12-22 法案消息 SMH -4.7%，12-23 休战延长 +1.8%，今天表态签署 -0.7%）。如果法案真的签署，影响的是英伟达、美光、AMD 等对华敞口较大的公司，我们只通过 QQQ 间接持有，暴露有限。这进一步支持了 12-18 的判断：个股芯片继续不碰，第五批分散仓位的优先选择放在非半导体的大型科技股上。\n另一个观察：VIX 14.82 已接近一年来的低位区，一个月内跌了约 45%。恐慌出清是回补的前提，但低 VIX 本身也意味着市场对坏消息的定价变薄——10 年期 5.03%、1 月加息预期都还在。回补可以按计划继续，但不要因为“波动低”而一次补太多。\n条件核对（12-18 watch）：QQQ 680.84（线 630）、SPY 740.23（线 680）、VIX 14.82（线 25/30）均远未触发；AAPL 345.67 > 315，LLY 1349.81 > 1230，BRK-B 587.84 > 540，MA 685.49 > 610。没有任何止损 / 减仓条件触发，今天不下单。\n对 12-25 周决策的准备：明天圣诞休市，按手册照常做周决策，以今天收盘为准。第五批硬条件（QQQ>650 且 VIX<20）满足。AMZN 274.21（距 MA200 +9.3%，RSI 72）趋势仍好，但 RSI 已升到 72，接近过热；META RSI 78 不追。周决策需要权衡：是否把第五批拆成两次、或部分转用宽基，避免追在短期高点。",
+  "watch": [
+    "QQQ 收盘跌破 630 且 VIX>25 → 卖出 12-21 成交的第四批 QQQ 72 股",
+    "QQQ 收盘跌破 600 且 VIX>30 → 卖出全部 QQQ",
+    "SPY 收盘跌破 680 且 VIX>25 → 卖出 12-21 成交的 SPY 新增 39 股",
+    "AAPL 收盘跌破 315 → 卖出剩余 57 股；LLY 收盘跌破 1230 → 卖出剩余 20 股",
+    "BRK-B 收盘跌破 540 → 卖出一半 46 股；MA 收盘跌破 610 → 卖出一半 40 股",
+    "12-25 周决策（圣诞休市照常决策）第五批条件：QQQ>650 且 VIX<20 → 约 5% 净值；AMZN RSI 72、META RSI 78 均偏热，考虑拆分或部分用宽基；VIX>25 暂停",
+    "AI 芯片出口管制法案是否正式签署、细则是否冲击美中休战；10 年期收益率在 5% 上方的走势与 1 月 FOMC 加息定价"
+  ]
+}
