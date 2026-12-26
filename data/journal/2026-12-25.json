@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-25",
+  "kind": "weekly",
+  "written_at": "21:45 ET",
+  "headline": "圣诞休市照常周决策：第五批分给AMZN与MSFT",
+  "mood": "偏多",
+  "market": "今天圣诞节美股休市，决策以 12-24 半日市收盘为准：SPY 740.23（本周 +1.8%），QQQ 680.84（本周 +0.4%），半导体整周偏弱（SMH 5 日 -4.2%、MU -11.6%、AMAT -8.9%），支付、通信、工业和平台股领涨。VIX 14.82（5 日 -27%，20 日 -45%），10 年期收益率约 5.03%，美元指数 106。12-23 公布的 11 月 PCE 环比 +0.1%、同比 3.8%，核心 PCE 同比 3.4%，为 2023 年 11 月以来最高，市场对 1 月 27 日 FOMC 加息 25 个基点的定价约 85%。",
+  "news": [
+    {
+      "title": "Fed's favored inflation gauge remained elevated in November",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation"
+    },
+    {
+      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+      "source": "Virginia Business / Reuters",
+      "url": "https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/"
+    },
+    {
+      "title": "Congress passes new AI chip export controls: five key takeaways",
+      "source": "Sidley Austin",
+      "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways"
+    },
+    {
+      "title": "US Congress passes sweeping chip export controls targeting China, pending Trump's signature",
+      "source": "SCMP",
+      "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+    },
+    {
+      "title": "Trump noncommittal on signing AI chip export bill passed unanimously by Congress",
+      "source": "Daily Caller",
+      "url": "https://dailycaller.com/2026/12/23/trump-noncommittal-signing-ai-chip-export-bill-passed-unanimously-congress"
+    }
+  ],
+  "thinking": "运行说明：今天（12-25，周五）圣诞休市，按手册照常做周决策。仓库快照为 21:25 ET 生成、交易日 12-24（最近一个交易日），无需触发工作流。订单按下一个交易日 12-28（周一）收盘价成交。12-24 的日志里提到「特朗普表示将签署芯片出口管制法案」，今天能找到的较可靠报道是：法案（S. 6088）已由参议院通过、众议院 12-21 以 331-0 通过，特朗普 12-22 表示「再看看」，尚未签署，据报最迟 1 月 1 日前要做决定——12-24 那条单一来源的说法应当更正为「尚未表态签署」。\n本周复盘：净值 991,240，本周 +0.99%（12-18 为 981,571），累计 -0.88%；QQQ 本周价格 +0.4%（677.90→680.84），全收益累计 -3.91%，SPY 累计 -3.02%。领先 QQQ 约 3.0 个百分点，比上周五（约 2.65）扩大约 0.4 个点。最大回撤仍为 -5.70%（QQQ -16.1%）。\n本周的领先来自结构而不是择时：芯片在出口管制法案的来回消息里整周走弱（SMH -4.2%），而 MA、BRK-B、XLV、LLY 这些非科技仓位稳步上涨，SPY 跑赢 QQQ 约 1.4 个点。\n判断对的：1）「个股芯片继续不碰」——本周 MU -11.6%、LRCX -10.3%、AMAT -8.9%，组合只通过 QQQ 间接承受；2）12-18 用 SPY 而不是全部加在 QQQ 做额外回补，本周 SPY 比 QQQ 多涨约 1.4 个点；3）止损按波动率放宽到 5%~8% 后，本周没有再被洗出，所有持仓都远离止损线。\n判断错的或存疑的：1）12-24 采信了「特朗普将签署」的单一来源标题，事实是他尚未表态，下次对单一来源的政策消息要更谨慎地写；2）组合仍有约 29% 现金加 15% SHY，在 VIX 15 的环境里，这个配置的机会成本在上升——上周已经说过，本周的领先不能掩盖这一点。\n本周决策：执行第五批，约 5% 净值，拆成两只大型科技个股各约 2.5%。\n对照条件：12-18 写下「QQQ>650 且 VIX<20 → 约 5% 净值，优先 AMZN / META 等大型科技个股」：QQQ 680.84 ✓、VIX 14.82 ✓，整周持续满足。\n1）买入约 2.5 万美元 AMZN。距 MA200 +9.3%、距 MA50 +6.4%，60 日 +10%，趋势是观察池大型科技里最健康的之一；本周有 AI 购物合作和核电长期购电协议的消息，业务上不受芯片出口管制的直接冲击。缺点是 RSI 72 偏热，所以只买计划的一半。\n2）买入约 2.5 万美元 MSFT（代替原本备选的 META）。META RSI 78、20 日 +20.8%，短线过热，不追；MSFT 距 MA200 +3.6%、仍在长期趋势之上，RSI 57，距 52 周高 -16.5%，估值和位置都比 META 舒服，并且同样是云/软件而非芯片，与 AMZN、AAPL、QQQ 的重合有限。它的弱点是 60 日 -9%、仍低于 MA50，所以止损也写得明确。\n为什么拆分、为什么不更多：VIX 已接近一年低位，坏消息的定价变薄；核心 PCE 3.4% 创三年新高，1 月加息概率约 85%，10 年期站在 5% 上方，这是估值的天花板。成交在节后第一个交易日，假期周成交清淡，追在短期高点的风险仍在。\n不动的：QQQ（约 18%，接近 20% 上限）、SPY（约 17%）、SHY（15%）、MA、BRK-B、XLV、LLY、AAPL 全部持有。SHY 在加息周期里继续作为现金替代，不拉长久期。\n交易后大致结构：现金约 23.5%、SHY 15%、QQQ 约 18%、SPY 约 17%，MA、BRK-B、XLV 各约 5%，LLY 约 2.7%、AMZN、MSFT 各约 2.5%、AAPL 约 2%。持仓 10 只，现金比上周再少约 5 个点。\n下周计划（12-28 至 1-1 跨年周，1-1 休市；下一次周决策 1-1 元旦休市，按手册周五照常决策）：1）观察第五批成交后的表现；2）若 QQQ>660、VIX<20 且 10 年期<5.2%，1-1 周决策可考虑第六批约 3%~5% 净值，候选包括补齐 AMZN/MSFT 到约 4%，或观察 META 回落到 RSI 65 以下；3）若 VIX 回到 25 以上，暂停所有新增；4）出口管制法案在 1 月 1 日前的签署或否决结果。",
+  "watch": [
+    "QQQ 收盘跌破 630 且 VIX>25 → 卖出 12-21 成交的第四批 QQQ 72 股",
+    "QQQ 收盘跌破 600 且 VIX>30 → 卖出全部 QQQ",
+    "SPY 收盘跌破 680 且 VIX>25 → 卖出 12-21 成交的 SPY 新增 39 股",
+    "AMZN 收盘跌破 252 → 卖出 12-28 成交的全部 AMZN（12-24 收 274.21，距约 8%）",
+    "MSFT 收盘跌破 430 → 卖出 12-28 成交的全部 MSFT（12-24 收 466.63，距约 7.8%）",
+    "AAPL 收盘跌破 315 → 卖出剩余 57 股；LLY 收盘跌破 1230 → 卖出剩余 20 股",
+    "BRK-B 收盘跌破 540 → 卖出一半 46 股；MA 收盘跌破 610 → 卖出一半 40 股",
+    "1-1 周决策（元旦休市照常决策）第六批条件：QQQ>660、VIX<20 且 10 年期<5.2% → 约 3%~5% 净值；VIX>25 暂停",
+    "AI 芯片出口管制法案 1 月 1 日前签署或否决；1 月 27 日 FOMC 加息定价（约 85%）；10 年期收益率能否守在 5.2% 以下"
+  ]
+}
