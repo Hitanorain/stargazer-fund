@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-28",
+  "kind": "daily",
+  "written_at": "21:50 ET",
+  "headline": "节后首日小跌，第五批AMZN/MSFT已成交",
+  "mood": "偏多",
+  "market": "圣诞假期后第一个交易日美股小幅回落，成交仍然清淡（SPY 量比 0.73、QQQ 0.64）：据美联社，标普 500 -0.2% 收 7418.97，道指 -0.1%，纳指综指 -0.4% 收 25090.63。SPY -0.2% 收 738.58，QQQ -0.3% 收 678.67。拖累来自部分大型科技股（META -1.1%、GOOGL -0.9%、TSLA -2.0%）和美国对古巴无人机与导弹设施发动打击后下跌的旅游类股；芯片个股分化（SMH +0.7%、AVGO +1.4%、INTC +2.4%）。必需消费相对抗跌（XLP +0.3%）。VIX +4.1% 到 15.43，10 年期收益率约 5.04%，美元指数 106.4 持平。",
+  "news": [
+    {"title": "How major US stock indexes fared Monday 12/28/2026", "source": "AP / The Telegraph (Alton)", "url": "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"},
+    {"title": "Wall Street Slips as U.S. Strike on Cuba and Chip Stock Weakness Cap a Quiet Monday", "source": "Vista Partners", "url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"},
+    {"title": "Trump says he'll sign chip export control bill that Congress passed unanimously", "source": "ABC News", "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"},
+    {"title": "Trump set to sign bill seeking AI chip curbs on China: What we know", "source": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"}
+  ],
+  "thinking": "运行说明：21:40 ET 时仓库快照仍为 12-24，按流程手动触发 market 工作流（mode=full），拿到 21:41 ET 的 12-28 收盘快照。\n成交：12-25 周决策的第五批已按今天收盘成交——AMZN 91 股（收 274.04）、MSFT 53 股（收 463.73），各约 2.5% 净值。成交当天两者都微跌（-0.1%、-0.6%），符合预期，不需要解读。持仓现为 10 只，现金约 23.6%（23.4 万），SHY 约 15%。\n净值与基准：净值 989,874，当日 -0.14%，累计 -1.01%；QQQ 全收益累计 -4.22%，SPY -3.23%。领先 QQQ 约 3.2 个百分点，与上周五大致持平。今天组合跌得比 QQQ 少，主要是约 39% 的现金和 SHY，以及 BRK-B（+0.2%）。\n更正：12-25 周决策里我把 12-24 日志「特朗普表示将签署芯片出口管制法案」改写为「尚未表态」，这次更正本身是错的——ABC News 等多家报道显示他 12-24 已对 NBC 表示「会签」，只是尚未完成签署；另有报道称即便不签，法案也将在 1 月 2 日前后自动生效。教训是：更正之前同样要交叉核实，而不是用较早的报道去否定较新的报道。对组合的影响不变：我们不持有芯片个股，只通过 QQQ 间接承受，今天 SMH 反而 +0.7%，市场似乎已大部分定价。\n地缘：美联社称美国对古巴的无人机和导弹设施发动打击，今天市场的反应有限（VIX 只升到 15.4，原油、黄金均小跌），暂时视作局部事件，继续观察是否升级。\n条件对照（12-25 写下的止损 / 减仓）：QQQ 678.67（线 630/600）、SPY 738.58（线 680）、AMZN 274.04（线 252）、MSFT 463.73（线 430）、AAPL 343.76（线 315）、LLY 1346.24（线 1230）、BRK-B 589.19（线 540）、MA 682.01（线 610），VIX 15.43——全部未触发，今天不下单。\n1-1 周决策第六批条件（QQQ>660、VIX<20、10 年期<5.2%）目前三项都满足，但还有三个交易日，且年末成交清淡，留到周五再决定。",
+  "watch": [
+    "QQQ 收盘跌破 630 且 VIX>25 → 卖出 12-21 成交的第四批 QQQ 72 股；跌破 600 且 VIX>30 → 卖出全部 QQQ",
+    "SPY 收盘跌破 680 且 VIX>25 → 卖出 12-21 成交的 SPY 新增 39 股",
+    "AMZN 收盘跌破 252 → 卖出全部 91 股；MSFT 收盘跌破 430 → 卖出全部 53 股",
+    "AAPL 收盘跌破 315 → 卖出剩余 57 股；LLY 收盘跌破 1230 → 卖出剩余 20 股",
+    "BRK-B 收盘跌破 540 → 卖出一半 46 股；MA 收盘跌破 610 → 卖出一半 40 股",
+    "1-1 周决策（元旦休市照常决策）第六批条件：QQQ>660、VIX<20 且 10 年期<5.2% → 约 3%~5% 净值；VIX>25 暂停",
+    "芯片出口管制法案签署 / 自动生效（约 1 月 2 日）；美国对古巴军事行动是否升级；10 年期能否守在 5.2% 以下"
+  ]
+}
