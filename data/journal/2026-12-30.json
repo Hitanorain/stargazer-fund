@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-30",
+  "kind": "daily",
+  "written_at": "21:45 ET",
+  "headline": "鹰派纪要叠加科技走弱，美股三连跌",
+  "mood": "偏多",
+  "market": "美股连续第三天下跌，约 86% 的标普成分股收跌：标普 500 -0.8% 收 7331.44，道指 -1% 收 49962.51，重新跌破 5 万点，纳指综指 -0.8% 收 24729.82，罗素 2000 -1.5%。SPY -0.9% 收 729.61，QQQ -0.8% 收 669.63，SMH -1.6%、NVDA -2.5%、META -2.3%，MSFT、BRK-B 基本持平。当天公布的 12 月 FOMC 会议纪要偏鹰：几乎所有委员认为还需要继续加息，两位曾考虑加 50 个基点。VIX 升到 16.82（+8%），快照里的 10 年期收益率仍约 5.06%（部分报道盘中最高 5.09%）。年末成交依然清淡。",
+  "news": [
+    {"title": "How major US stock indexes fared Wednesday 12/30/2026", "source": "AP / ABC News", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"},
+    {"title": "Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day", "source": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"},
+    {"title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation", "source": "NBC Montana / AP", "url": "https://nbcmontana.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation"},
+    {"title": "Stock Market News for Dec 30, 2026", "source": "Nasdaq / Zacks", "url": "https://www.nasdaq.com/articles/stock-market-news-dec-30-2026"}
+  ],
+  "thinking": "运行说明：21:40 ET 时仓库快照仍为 12-29，按流程手动触发 market 工作流（mode=full），拿到 21:41 ET 的 12-30 收盘快照。\n净值与基准：净值 984,411，当日 -0.42%，累计 -1.56%；QQQ 全收益累计 -5.50%，SPY -4.41%。领先 QQQ 约 3.9 个百分点，比昨天再扩大约 0.3 个点。今天下跌比前两天更普遍——连 XLV（-0.6%）、MA（-1.0%）、LLY（-0.8%）、XLP（-1.3%）这些防守和非科技仓位也跟着跌，组合跌幅因此比前两天大；不过约 39% 的现金和 SHY 仍然把当日跌幅压在 QQQ 的一半左右。MSFT +0.1%、BRK-B +0.1% 是少数收红的持仓；AMZN -0.8% 回到成本以下约 0.9%。最大回撤仍为 -5.70%。\n纪要怎么看：12 月会议加息到 4.00%~4.25%，纪要显示几乎所有委员认为还要继续加息、有人讨论过 50 个基点。这和 12-25 周决策里「1 月加息概率约 85%、10 年期 5% 是估值天花板」的判断一致，市场大体已经定价，所以 VIX 只升到 16.8，没有恐慌。但它说明 2027 年上半年的利率环境不会放松，高估值科技股的估值压力还在。我们组合里 SHY 是短久期，加息对它的影响有限。\n条件对照（12-25 写下的止损 / 减仓）：QQQ 669.63（线 630/600，且需 VIX>25/30）、SPY 729.61（线 680）、AMZN 271.84（线 252）、MSFT 462.17（线 430）、AAPL 339.98（线 315）、LLY 1339.25（线 1230）、BRK-B 591.36（线 540）、MA 676.52（线 610），VIX 16.82——全部未触发，今天不下单。\n第六批条件（QQQ>660、VIX<20、10 年期<5.2%）仍然满足，但 QQQ 三天回落约 1.6%，离 660 只剩约 1.5%，10 年期离 5.2% 约 14 个基点，余量都在变薄。周五（1-1 元旦休市）照常周决策时，会把「三连跌 + 鹰派纪要」和「条件仍满足」放在一起权衡：倾向于先只做 3% 的下限，或者等跌势企稳再加。年末最后一个交易日 12-31 的走势也要看。",
+  "watch": [
+    "QQQ 收盘跌破 630 且 VIX>25 → 卖出 12-21 成交的第四批 QQQ 72 股；跌破 600 且 VIX>30 → 卖出全部 QQQ",
+    "SPY 收盘跌破 680 且 VIX>25 → 卖出 12-21 成交的 SPY 新增 39 股",
+    "AMZN 收盘跌破 252 → 卖出全部 91 股；MSFT 收盘跌破 430 → 卖出全部 53 股",
+    "AAPL 收盘跌破 315 → 卖出剩余 57 股；LLY 收盘跌破 1230 → 卖出剩余 20 股",
+    "BRK-B 收盘跌破 540 → 卖出一半 46 股；MA 收盘跌破 610 → 卖出一半 40 股",
+    "1-1 周决策（元旦休市照常决策）第六批条件：QQQ>660、VIX<20 且 10 年期<5.2% → 约 3%~5% 净值；VIX>25 暂停",
+    "12-31 年末最后一个交易日能否止住三连跌；10 年期是否逼近 5.2%；1 月 26~27 日 FOMC 加息幅度（25 还是 50 个基点）"
+  ]
+}
