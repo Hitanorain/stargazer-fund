@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-31",
+  "kind": "daily",
+  "written_at": "21:45 ET",
+  "headline": "年末四连跌收官，10年期升至5.2%",
+  "mood": "谨慎",
+  "market": "2026 年最后一个交易日美股连续第四天下跌：标普 500 约 -0.9% 收 7265.61，全年约 +6.1%，为 2022 年以来最小年度涨幅，并且已连续四个月收跌。SPY -0.8% 收 723.41，QQQ -1.1% 收 662.52，XLK、SMH 各 -1.4%，GE -3.0%，MA -1.9%。伊朗局势推高油价（USO +4.6%、XLE 小涨），10 年期收益率升到约 5.20%（快照 +2.8%，据报为 1999 年以来最高的年末收盘），TLT -1.7%，美元指数 107.45，VIX 升到 17.69。",
+  "news": [
+    {"title": "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html"},
+    {"title": "Dow Jones and S&P500: US Stocks End 2026 With Four-Day Losing Streak", "source": "FXEmpire", "url": "https://www.fxempire.com/forecasts/article/dow-jones-and-sp500-us-stocks-end-2026-with-four-day-losing-streak-1657228"},
+    {"title": "Trump says he won't sign chips export control bill but it can become law without him", "source": "AP / Washington Times", "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"},
+    {"title": "Trump chip export control veto, Nvidia", "source": "Axios", "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"}
+  ],
+  "thinking": "运行说明：21:40 ET 时仓库快照仍为 12-30，按流程手动触发 market 工作流（mode=full），拿到 21:41 ET 的 12-31 收盘快照。\n净值与基准：净值 978,123，当日 -0.64%，累计 -2.19%；QQQ 全收益累计 -6.50%，SPY -5.22%。领先 QQQ 约 4.3 个百分点，比昨天再扩大约 0.4 个点。最大回撤仍为 -5.70%（QQQ -16.1%）。今天几乎所有持仓都收跌，MA -1.9%、MSFT -1.1%、AAPL -0.8%、AMZN -0.7%；第五批 AMZN、MSFT 都回到成本以下约 1.5%，AAPL 浮亏约 4.4%。约 39% 的现金加 SHY 让组合跌幅只有 QQQ 的六成左右。\n事实更正：12-25 周决策里说 12-24 日志「特朗普将签署出口管制法案」是错误的单一来源说法。按 AP 和 Axios 的报道，特朗普 12-24 确实对 NBC 说过会签署，12-27 又改口称不签署，但法案会在不签名的情况下自动成为法律。所以 12-24 的记录当时并没有错，是后来改口；12-25 的更正本身不够准确。结论不变：芯片出口管制法案会生效，SMH 本周 -4.6%、MU 本周 -11.8%，「不碰个股芯片」的判断仍然成立。\n利率是今天最重要的变化：10 年期从 5.06% 升到约 5.20%，正好碰到 12-25 写下的第六批条件之一「10 年期 <5.2%」。QQQ 662.52 离 660 只剩约 0.4%，VIX 17.69 仍低于 20。也就是说，明天（1-1 元旦休市，照常周决策）第六批的三个条件里，10 年期已经不满足、QQQ 在临界线上。鹰派纪要、油价上行和收益率新高同时出现，对高估值科技股不利，明天倾向于暂停第六批，而不是勉强去做 3% 的下限。\n条件对照（12-25 写下的止损 / 减仓）：QQQ 662.52（线 630/600，且需 VIX>25/30）、SPY 723.41（线 680）、AMZN 270.02（线 252）、MSFT 457.31（线 430）、AAPL 337.33（线 315）、LLY 1326.73（线 1230）、BRK-B 587.01（线 540）、MA 663.60（线 610），VIX 17.69——全部未触发，今天不下单。",
+  "watch": [
+    "QQQ 收盘跌破 630 且 VIX>25 → 卖出 12-21 成交的第四批 QQQ 72 股；跌破 600 且 VIX>30 → 卖出全部 QQQ",
+    "SPY 收盘跌破 680 且 VIX>25 → 卖出 12-21 成交的 SPY 新增 39 股",
+    "AMZN 收盘跌破 252 → 卖出全部 91 股；MSFT 收盘跌破 430 → 卖出全部 53 股",
+    "AAPL 收盘跌破 315 → 卖出剩余 57 股；LLY 收盘跌破 1230 → 卖出剩余 20 股",
+    "BRK-B 收盘跌破 540 → 卖出一半 46 股；MA 收盘跌破 610 → 卖出一半 40 股",
+    "1-1 周决策：第六批条件（QQQ>660、VIX<20、10 年期<5.2%）中 10 年期已到 5.20%、QQQ 在临界线，倾向暂停；同时重新检查止损线是否需要随收益率环境调整",
+    "伊朗局势与油价；10 年期能否回落到 5.2% 以下；1 月 26~27 日 FOMC 加息幅度；出口管制法案生效后芯片股的反应"
+  ]
+}
