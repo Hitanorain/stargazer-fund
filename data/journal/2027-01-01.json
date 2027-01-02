@@ -1,0 +1,24 @@
+{
+  "date": "2027-01-01",
+  "kind": "weekly",
+  "written_at": "21:40 ET",
+  "headline": "元旦休市周决策：10年期触线，暂停第六批",
+  "mood": "谨慎",
+  "market": "今天元旦，美股休市，决策以 12-31 收盘为准：跨年周美股四连跌，SPY 本周 -2.3%（740.23→723.41），QQQ -2.7%（680.84→662.52），SMH 5 日 -4.6%、MU -11.8%，能源逆势走强（XLE +1.9%、CVX +3.5%）。10 年期收益率升到约 5.20%，美元指数 107.44，VIX 从 14.82 升到 17.69。鹰派 FOMC 纪要、伊朗局势推升油价和收益率新高是本周的三条主线。",
+  "news": [
+    {"title": "The Week Ahead: Fed Minutes Test Stock Market Recovery in Holiday-Shortened Week", "source": "FXEmpire", "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"},
+    {"title": "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html"},
+    {"title": "Iran in 2027: the longest night has passed but region's energy sector still faces perils", "source": "The National", "url": "https://thenationalnews.com/business/energy/2026/12/28/iran-in-2027-the-longest-night-has-passed-but-regions-energy-sector-still-faces-perils"},
+    {"title": "Trump says he won't sign chips export control bill but it can become law without him", "source": "AP / Washington Times", "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"}
+  ],
+  "thinking": "运行说明：今天（1-1，周五）元旦休市，按手册照常做周决策。仓库快照生成于 1-1 03:09 ET、交易日 12-31（最近一个交易日），今天不是交易日，无需触发工作流。如有订单将在 1-4（周一）收盘成交。今天休市，能检索到的新消息很少，决策主要基于 12-31 收盘数据和本周已记录的新闻。\n本周复盘：净值 978,123，本周 -1.32%（12-25 为 991,240），累计 -2.19%；QQQ 本周价格 -2.7%，全收益累计 -6.50%，SPY 累计 -5.22%。领先 QQQ 约 4.3 个百分点，比上周五（约 3.0）扩大约 1.3 个点。最大回撤仍为 -5.70%（QQQ -16.1%）。\n本周的超额收益主要来自防守结构：约 24% 现金加 15% SHY，组合跌幅大约只有 QQQ 的一半。换句话说，在下跌周领先是这个配置本来就该做到的，不能算择时能力。\n判断对的：1）不碰个股芯片——出口管制法案将在特朗普不签名的情况下生效，MU 本周 -11.8%、SMH -4.6%；2）SHY 作为现金替代不拉长久期，本周 TLT -2.6%，SHY 只有 -0.2%；3）12-25 把第五批拆半、没有全部压在 META 上，META 本周 -3.7%。\n判断错的：1）第五批 AMZN、MSFT 在节后高点附近成交，一周后都浮亏约 1.5%。12-25 写的「VIX 接近一年低位，坏消息的定价变薄」说对了，但我还是照做了，说明条件设置偏松；2）12-24/12-25 关于出口管制法案签署的记录前后两次修正，单一来源的政策消息要等到第二个来源确认再写。\n本周决策：不交易，暂停第六批。\n对照 12-25 写下的第六批条件：QQQ>660（662.52，勉强满足，只高约 0.4%）、VIX<20（17.69 ✓，但一周内升了 19%）、10 年期<5.2%（5.20，不满足）。三条里有一条不满足、一条在临界线上，按事先写好的规则暂停。更重要的是方向：收益率创下 1999 年以来最高的年末收盘，市场对 1 月 27 日 FOMC 加息的定价很高，油价又在推升通胀预期。这种时候给高估值科技股加仓，相当于在估值天花板下面追涨。\n为什么也不减仓：所有止损线都离得很远（QQQ 630/600 还要求 VIX>25/30，AMZN 252、MSFT 430、AAPL 315、LLY 1230、BRK-B 540、MA 610），组合回撤只有 -5.7%，没有新的基本面坏消息。现金加 SHY 约 39% 已经是足够的缓冲，不需要再防守。\n止损线复查：12-31 写了要看止损线是否该随收益率环境调整。结论是维持不变。现有线距离现价约 5%~8%，是 12-18 按波动率放宽后的结果；如果因为利率上行就收紧，很容易在正常波动里被洗出，回到 12 月初来回交易的老问题。\n下周计划（1-4 至 1-8；1-8 周五周决策）：1）重点看 12 月非农和 10 年期收益率，这是决定能不能继续加仓的关键；2）第七批（原第六批顺延）条件：QQQ>660、VIX<20 且 10 年期回落到 5.15% 以下 → 约 3% 净值，候选是把 AMZN/MSFT 补到约 4%，或者等 META 回调；3）VIX>25 暂停所有新增；10 年期站上 5.35% 则考虑把 SPY 的 12-21 新增 39 股减回现金（到周决策时再定，不在日常执行）；4）观察出口管制法案生效后芯片股是否止跌，现阶段仍然只通过 QQQ 间接持有芯片。",
+  "watch": [
+    "QQQ 收盘跌破 630 且 VIX>25 → 卖出 12-21 成交的第四批 QQQ 72 股；跌破 600 且 VIX>30 → 卖出全部 QQQ",
+    "SPY 收盘跌破 680 且 VIX>25 → 卖出 12-21 成交的 SPY 新增 39 股",
+    "AMZN 收盘跌破 252 → 卖出全部 91 股；MSFT 收盘跌破 430 → 卖出全部 53 股",
+    "AAPL 收盘跌破 315 → 卖出剩余 57 股；LLY 收盘跌破 1230 → 卖出剩余 20 股",
+    "BRK-B 收盘跌破 540 → 卖出一半 46 股；MA 收盘跌破 610 → 卖出一半 40 股",
+    "1-8 周决策第七批条件：QQQ>660、VIX<20 且 10 年期<5.15% → 约 3% 净值（补 AMZN/MSFT 或回调后的 META）；VIX>25 暂停所有新增；10 年期>5.35% → 周决策时考虑减回 SPY 新增 39 股",
+    "12 月非农就业与失业率；10 年期收益率与美元；伊朗局势与油价；1 月 26~27 日 FOMC 加息定价；出口管制法案生效后芯片股的反应"
+  ]
+}
